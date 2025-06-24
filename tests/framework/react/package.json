@@ -3,7 +3,7 @@
   "private": true,
   "devDependencies": {
     "react-scripts": "5.0.1",
-    "webpack": "5.88.1"
+    "webpack": "5.94.0"
   },
   "dependencies": {
     "@twilio/voice-sdk": "file:../../..",
